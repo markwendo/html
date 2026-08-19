@@ -1,59 +1,243 @@
+
 * {
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #f4f7fb;
-    color: #222;
-}
-
-header {
-    background: #172554;
-    color: white;
-    text-align: center;
-    padding: 40px 20px;
-}
-
-header h1 {
-    margin: 0 0 10px 0;
-    font-size: 40px;
-}
-
-header p {
-    margin: 0;
-    font-size: 18px;
-}
-
-main {
-    width: 90%;
-    max-width: 900px;
-    margin: 40px auto;
-}
-
-section {
-    background: white;
-    margin-bottom: 25px;
-    padding: 25px;
-    border-radius: 10px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-}
-
-section h2 {
-    margin-top: 0;
-    color: #172554;
-}
-
-section p {
-    font-size: 16px;
+    background: #f3f6fb;
+    color: #1f2937;
     line-height: 1.7;
 }
 
-footer {
-    background: #172554;
+
+/* HERO SECTION */
+
+header {
+    background: linear-gradient(135deg, #172554, #1e3a8a, #2563eb);
     color: white;
+    padding: 80px 20px;
     text-align: center;
-    padding: 20px;
+    position: relative;
+    overflow: hidden;
 }
 
+header::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    top: -100px;
+    left: -100px;
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    bottom: -100px;
+    right: -80px;
+}
+
+.hero {
+    max-width: 800px;
+    margin: auto;
+    position: relative;
+    z-index: 1;
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.15;
+    margin: 0 0 20px;
+}
+
+.hero h1 span {
+    color: #93c5fd;
+}
+
+.hero p {
+    font-size: 19px;
+    max-width: 650px;
+    margin: auto;
+    color: #dbeafe;
+}
+
+
+/* MAIN CONTENT */
+
+main {
+    width: 90%;
+    max-width: 950px;
+    margin: 50px auto;
+}
+
+
+/* CARDS */
+
+.card {
+    display: flex;
+    gap: 25px;
+    background: white;
+    margin-bottom: 25px;
+    padding: 32px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e5e7eb;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 35px rgba(15, 23, 42, 0.12);
+}
+
+
+/* SECTION NUMBERS */
+
+.number {
+    min-width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dbeafe;
+    color: #1d4ed8;
+    font-weight: bold;
+    border-radius: 12px;
+}
+
+
+/* HEADINGS */
+
+.card h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: #172554;
+    font-size: 25px;
+}
+
+.card p {
+    margin-bottom: 0;
+    color: #4b5563;
+    font-size: 16px;
+}
+
+
+/* PROBLEM STATEMENT */
+
+.highlight {
+    border-left: 6px solid #2563eb;
+    background: linear-gradient(135deg, #ffffff, #eff6ff);
+}
+
+.highlight .problem-statement {
+    font-size: 18px;
+    color: #1e3a8a;
+    font-weight: 500;
+}
+
+
+/* EVIDENCE */
+
+.evidence-card {
+    background: #f8fafc;
+}
+
+.evidence {
+    background: white;
+    padding: 18px;
+    margin-top: 15px;
+    border-radius: 12px;
+    border-left: 4px solid #2563eb;
+}
+
+.evidence strong {
+    color: #1d4ed8;
+}
+
+.evidence p {
+    margin-top: 5px;
+}
+
+
+/* HYPOTHESIS */
+
+.hypothesis {
+    background: linear-gradient(135deg, #172554, #1e3a8a);
+    color: white;
+}
+
+.hypothesis h2 {
+    color: white;
+}
+
+.hypothesis p {
+    color: #dbeafe;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer p {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 5px;
+}
+
+footer span {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .card {
+        flex-direction: column;
+        padding: 24px;
+    }
+
+    .number {
+        width: 48px;
+    }
+
+}
