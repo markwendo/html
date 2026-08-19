@@ -239,5 +239,77 @@ footer span {
     .number {
         width: 48px;
     }
+/* NEWSLETTER */
 
+.newsletter {
+    margin: 40px 0;
+    padding: 50px 30px;
+    text-align: center;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+}
+
+.newsletter-content {
+    max-width: 650px;
+    margin: auto;
+}
+
+.newsletter h2 {
+    color: #172554;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.newsletter p {
+    color: #4b5563;
+}
+
+#newsletterForm {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+#email {
+    width: 60%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+#email:focus {
+    border-color: #2563eb;
+}
+
+#newsletterForm button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#newsletterForm button:hover {
+    background: #1d4ed8;
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    #newsletterForm {
+        flex-direction: column;
+    }
+
+    #email {
+        width: 100%;
+    }
+}
 }
