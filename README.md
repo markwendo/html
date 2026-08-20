@@ -1,57 +1,64 @@
 LoanWise 💰
 
-LoanWise is a website I created to help people, especially young and first-time borrowers, understand loans better.
+LoanWise is a website I created to help young and first-time borrowers understand loans before they decide to borrow.
 
-A lot of people take loans without fully understanding how much they will actually have to pay back. Things like interest, extra fees, and repayment periods can make a loan cost much more than expected.
+🎯 Problem Statement
 
-Why I made LoanWise
+Young and first-time borrowers in Kenya can struggle to understand the true cost of loans, especially when they are considering short-term or high-interest loans. They may not fully understand interest rates, extra fees, or repayment terms, which can lead to unexpected repayment costs.
 
-I wanted to create something simple that could help people understand what they are getting into before taking a loan.
+💡 My Solution
 
-The website explains things like:
+LoanWise gives users a simple way to learn about the different parts of a loan before making a decision.
 
-How interest affects a loan
-Why repayment periods matter
-How extra fees increase the cost
-What the total cost of a loan can look like
-Why understanding a loan before accepting it is important
-Who is it for?
+With the prototype, users can:
 
-LoanWise is mainly aimed at:
+Learn how loan interest works
+Understand repayment terms
+Learn how additional fees affect the total cost
+Explore information about responsible borrowing
+Sign up for updates through the website form
 
-Young people
-First-time borrowers
-People who don't know much about loans
-Anyone who wants to understand borrowing better
-How I built it
+The goal is to make loan information easier to understand instead of using complicated financial terms.
 
-I used three main technologies:
+🛠️ Tools Used
 
-HTML – to build the website
-CSS – to make the website look better
-JavaScript – to add interaction and functionality
-What's in the project?
-html/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-Future ideas
+I built the project using:
 
-If I continue working on LoanWise, I'd like to add things such as:
+HTML – for the structure of the website
+CSS – for the design and layout
+JavaScript – for interactive features
+Cursor – for coding and development
+GitHub – for storing and managing the project
+GitHub Pages – for hosting the website
+AI tools – used to help with development, ideas, and debugging
+⚠️ Known Limitations
 
-A proper loan calculator
-Loan comparison
+This is still a prototype, so it has some limitations.
+
+For example, the website does not currently connect to real lenders or provide live loan information. It also does not give personalised financial advice or guarantee that a particular loan is suitable for a user.
+
+🔒 Data Privacy
+
+LoanWise does not currently collect or store sensitive personal information.
+
+The prototype's newsletter form is only included to demonstrate the feature and does not currently connect to a real database or permanently store user information.
+
+🚀 Future Improvements
+
+If I continue developing LoanWise, I would like to add:
+
+A working loan calculator
+Real-time loan comparisons
 Repayment reminders
-More financial education
+More financial-literacy content
 A mobile version
-More examples using real-life situations
-⚠️ Important Note
+More realistic loan examples
+⚠️ Disclaimer
 
-LoanWise is only an educational project. It does not give financial advice, provide loans, or guarantee that a financial decision will be successful.
+LoanWise is an educational project. It does not provide financial advice, issue loans, or guarantee financial outcomes.
 
-Final Thoughts
+👨‍💻 Project
 
-I made LoanWise because I think understanding money is something everyone should have access to. Even knowing thebetter decision before borrowing.
+Created as a financial-literacy project.
 
-Thanks for checking out my project! ❤️
+GitHub: markwendo/html
